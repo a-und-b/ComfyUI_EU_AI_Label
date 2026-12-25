@@ -2,8 +2,6 @@
 
 # AB EU AI Label: label AI images per Art. 50 EU AI Act in ComfyUI
 
-**The official EU AI icon in the image and machine-readable AI metadata in the file, as the last step of every generation.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_EU_AI_Label?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_EU_AI_Label/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![An image gets a visible AI label, is saved with XMP metadata, and the check node confirms the labeling](example_workflows/ab-eu-ai-label-label-save-check-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB EU AI Label: The official EU AI icon in the output image and machine-readable AI metadata in the file.">
+<img src="example_workflows/ab-eu-ai-label-label-save-check-preview.png" align="top" width="100%" alt="An image gets a visible AI label, is saved with XMP metadata, and the check node confirms the labeling">
 
 ---
 
